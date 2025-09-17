@@ -4,3 +4,4 @@
 - 2025-08-31: add tests for the allowlist
 - 2025-08-31: add whitelist merkle verification
 - 2025-09-01: add opensea metadata fields
+- 2025-09-17: add .env.example
