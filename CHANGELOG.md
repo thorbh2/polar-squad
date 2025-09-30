@@ -6,3 +6,4 @@
 - 2025-09-01: add opensea metadata fields
 - 2025-09-17: add .env.example
 - 2025-09-20: tweak gas limits in config
+- 2025-09-30: configure hardhat network
