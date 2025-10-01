@@ -7,3 +7,4 @@
 - 2025-09-17: add .env.example
 - 2025-09-20: tweak gas limits in config
 - 2025-09-30: configure hardhat network
+- 2025-10-01: fix royalty calculation
