@@ -10,3 +10,4 @@
 - 2025-10-01: fix royalty calculation
 - 2025-10-01: refactor contract for gas efficiency
 - 2025-10-14: add opensea metadata fields
+- 2025-10-14: add opensea metadata fields
